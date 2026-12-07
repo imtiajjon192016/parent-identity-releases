@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.17",
-  "apkUrl": "https://github.com/imtiajjon192016/parent-identity-releases/releases/download/v1.2.17/parent-identity-v1.2.17.apk",
-  "sha256": "09293329457f198ea10643583728c910654042c9692b2e4f3129a562f87b6ace",
+  "versionCode": 21,
+  "versionName": "1.2.18",
+  "apkUrl": "https://github.com/imtiajjon192016/parent-identity-releases/releases/download/v1.2.18/parent-identity-v1.2.18.apk",
+  "sha256": "3f170de930e1825c938c41fe86a9b573e3a953b1d0495df663922070a9529ce0",
   "releaseNotes": "Parent Identity update"
 }

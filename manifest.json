@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "1.2.72",
-  "apkUrl": "https://github.com/imtiajjon192016/parent-identity-releases/releases/download/v1.2.72/parent-identity-v1.2.72.apk",
-  "sha256": "fba6254568bbf68bd973d939a1dd5ac21690f84a11c0384a0724e117d796db77",
+  "versionCode": 76,
+  "versionName": "1.2.73",
+  "apkUrl": "https://github.com/imtiajjon192016/parent-identity-releases/releases/download/v1.2.73/parent-identity-v1.2.73.apk",
+  "sha256": "1a58c9b78bb35fe54a02deee157bcaa2cbbbad36562d4f460bb50480aa018dca",
   "releaseNotes": "What's new: Family information and notifications have been improved.",
   "releaseNotesBn": "নতুন সুবিধা: পরিবারের তথ্য ও বিজ্ঞপ্তি উন্নত হয়েছে"
 }
